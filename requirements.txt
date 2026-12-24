@@ -1,3 +1,4 @@
-
 streamlit
 pypdf
+sentence-transformers
+scikit-learn
